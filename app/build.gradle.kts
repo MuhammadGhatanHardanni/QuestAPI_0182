@@ -58,4 +58,7 @@ dependencies {
     implementation(libs.lifecycle.viewmodel.compose)
     implementation(libs.lifecycle.runtime.compose)
     implementation(libs.navigation.compose)
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.serialization.json)
+    implementation(libs.kotlin.serialization.json)
 }
