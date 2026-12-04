@@ -12,3 +12,6 @@
 
 ## Hasil edit data siswa
 <img width="1200" height="2541" alt="image" src="https://github.com/user-attachments/assets/9cd3cf41-c77d-43c7-93d5-f79389f764f4" />
+
+## Hapus data siswa
+<img width="1200" height="2541" alt="image" src="https://github.com/user-attachments/assets/f739a7c3-0e23-470b-b586-d40e5e918d65" />
