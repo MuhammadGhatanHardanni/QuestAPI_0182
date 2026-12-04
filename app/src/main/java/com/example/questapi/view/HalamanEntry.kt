@@ -25,11 +25,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.questapi.R
+import com.example.questapi.modeldata.DetailSiswa
+import com.example.questapi.modeldata.UIStateSiswa
 import com.example.questapi.uicontroller.route.DestinasiEntry
-import com.example.questapi.viewmodel.DetailsSiswa
 import com.example.questapi.viewmodel.EntryViewModel
 import com.example.questapi.viewmodel.PenyediaViewModel
-import com.example.questapi.viewmodel.UIStateSiswa
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -72,7 +72,7 @@ fun EntrySiswaScreen(
 @Composable
 fun EntrySiswaBody(
     uiStateSiswa: UIStateSiswa,
-    onSiswaValueChange: (DetailsSiswa) -> Unit,
+    onSiswaValueChange: (DetailSiswa) -> Unit,
     onSaveClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -81,7 +81,7 @@ fun EntrySiswaBody(
         modifier = modifier.padding(dimensionResource(id = R.dimen.padding_medium))
     ) {
         FormTambahSiswa(
-            detailSiswa = uiStateSiswa.detailsSiswa,
+            detailSiswa = uiStateSiswa.detailSiswa,
             onValueChange = onSiswaValueChange,
             modifier = Modifier.fillMaxWidth()
         )
@@ -98,9 +98,9 @@ fun EntrySiswaBody(
 
 @Composable
 fun FormTambahSiswa(
-    detailSiswa: DetailsSiswa,
+    detailSiswa: DetailSiswa,
     modifier: Modifier = Modifier,
-    onValueChange: (DetailsSiswa) -> Unit = {},
+    onValueChange: (DetailSiswa) -> Unit = {},
     enabled: Boolean = true
 ) {
     Column(
@@ -140,7 +140,7 @@ fun FormTambahSiswa(
             )
         }
         HorizontalDivider(
-            modifier = Modifier.padding(bottom = dimensionResource(R.dimen.padding_medium)),
+            modifier = Modifier.padding(bottom = dimensionResource(id = R.dimen.padding_medium)),
             thickness = dimensionResource(R.dimen.padding_small),
             color = DividerDefaults.color
         )
