@@ -15,3 +15,6 @@
 
 ## Hapus data siswa
 <img width="1200" height="2541" alt="image" src="https://github.com/user-attachments/assets/f739a7c3-0e23-470b-b586-d40e5e918d65" />
+
+## Hasil hapus data
+<img width="1200" height="2541" alt="image" src="https://github.com/user-attachments/assets/e416c228-9f6a-4681-a681-6cf2c6f4c641" />
