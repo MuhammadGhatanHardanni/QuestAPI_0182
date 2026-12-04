@@ -10,3 +10,5 @@
 ## Edit data Siswa
 <img width="1200" height="2541" alt="image" src="https://github.com/user-attachments/assets/96f2bf45-230a-49e8-9a49-9c0600778485" />
 
+## Hasil edit data siswa
+<img width="1200" height="2541" alt="image" src="https://github.com/user-attachments/assets/9cd3cf41-c77d-43c7-93d5-f79389f764f4" />
